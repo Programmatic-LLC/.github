@@ -1,6 +1,6 @@
 # Programmatic, LLC
 
-Welcome to the official GitHub of **Programmatic Dev**, where we specialize in harnessing the power of geospatial data to drive smarter decisions, optimize operations, and deliver innovative mapping solutions. Our expertise spans across various sectors, including business, government, and community development.
+Welcome to the official GitHub of **Programmatic, LLC**, where we specialize in harnessing the power of geospatial data to drive smarter decisions, optimize operations, and deliver innovative mapping solutions. Our expertise spans across various sectors, including business, government, and community development.
 
 ## Who We Are
 
